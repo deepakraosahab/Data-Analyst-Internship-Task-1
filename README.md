@@ -35,4 +35,5 @@ To clean and preprocess the raw dataset by checking missing values, duplicate re
 The dataset was checked and prepared using Microsoft Excel. No missing values or duplicate records were found. Column names were standardized and all data types were verified.
 
 ## Files Included
+- Mall_Customers.csv – Original raw dataset.
 - Task1_Data_Cleaning.xlsx – Cleaned dataset and cleaning summary.
